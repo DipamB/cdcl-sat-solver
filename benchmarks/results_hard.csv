@@ -1,0 +1,13 @@
+instance,solver,time_s,conflicts,restarts,deleted
+php5,cdcl,0.012,145,1,0
+php5,cdcl_no_restarts,0.011,142,0,0
+php5,cdcl_no_deletion,0.012,145,1,0
+php5,cdcl_early_limits,0.014,170,4,95
+php6,cdcl,0.123,855,6,600
+php6,cdcl_no_restarts,0.102,832,0,582
+php6,cdcl_no_deletion,0.176,805,6,0
+php6,cdcl_early_limits,0.199,1488,26,1226
+php7,cdcl,3.875,10823,45,8940
+php7,cdcl_no_restarts,1.636,4144,0,3551
+php7,cdcl_no_deletion,3.483,3654,18,0
+php7,cdcl_early_limits,4.362,13536,126,11667
