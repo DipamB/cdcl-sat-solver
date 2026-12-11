@@ -37,6 +37,7 @@ py main.py color edges.txt -k 3          # graph coloring (one "u v" pair per li
 py -m benchmarks.bench                   # random 3-SAT benchmark
 py -m benchmarks.bench_hard              # pigeonhole ablation
 py -m benchmarks.plot                    # plot results
+py -m streamlit run app.py              # Sudoku web UI
 ```
 
 ## Testing
@@ -52,7 +53,7 @@ py -m benchmarks.plot                    # plot results
 
 Measured on my machine (Python 3.14, Windows). Single-threaded, pure Python.
 
-**Hard Sudoku** (famous 17-clue-style puzzle): solved in 0.036 s with 55 conflicts, and the result passes an independent validity check.
+**Hard Sudoku** (hard puzzle): solved in 0.036 s with 55 conflicts, and the result passes an independent validity check.
 
 **Random 3-SAT at clause ratio 4.26** (10 instances per size, average time in seconds)
 
@@ -96,4 +97,3 @@ Caveats: one run per cell, one problem family, and conflict counts vary a lot be
 - Recursive learned-clause minimization
 - DRAT proof logging for UNSAT answers
 - SATLIB benchmark instances
-- A Streamlit UI for Sudoku
